@@ -9,17 +9,14 @@
 
 ## Distribution & Runtime
 
-**Download size: approximately 145 MB**
+**Application size: approximately 9 MB**
 
-1nox to0l is distributed as a self-contained Windows application. The required .NET runtime is bundled with the application, meaning users do not need to separately install the .NET runtime to launch it.
+The application itself is lightweight, but requires the .NET 8 Desktop Runtime to be installed separately.
 
-- Self-contained deployment
-- Runtime included
-- No separate .NET installation required
-- Designed for Windows 10/11 x64
-
-The larger package size is due to the bundled runtime and application dependencies.
-
+- Lightweight 9 MB application
+- Requires .NET 8 Desktop Runtime
+- Runtime is not bundled
+- Windows 10/11 x64
 
 ## Features & Modules
 

@@ -1,35 +1,108 @@
 # 1nox to0l
+### Network Intelligence · Reverse Engineering · Security Utilities
 
-**An all-in-one network intelligence and diagnostics toolkit.**
+**A multi-purpose Windows toolkit developed by 1nox.**
 
-1nox to0l is a Windows desktop application designed to bring useful network analysis, IP intelligence and diagnostic utilities together in one clean interface.
+1nox to0l brings together network analysis, reverse engineering utilities, file inspection, cryptographic hashing, IP intelligence and system diagnostics in one desktop application.
 
-Built with a custom graphite UI, smooth animations and an organized navigation system.
+## Features & Modules
 
-### Features
+### 01. IP Intelligence
+- IP address lookup
+- IPv4 and IPv6 information
+- IP geolocation
+- ASN information
+- ISP information
+- Public IP detection
+- Reverse IP lookup
 
-- **IP Intelligence** — IP address information and geolocation lookup.
-- **Reverse IP Lookup** — Explore reverse IP information and associated infrastructure.
-- **Reverse DNS** — Resolve IP addresses to their DNS hostnames.
-- **DNS Diagnostics** — DNS records, resolution and troubleshooting.
-- **Domain Intelligence** — Domain information and DNS analysis.
-- **Network Diagnostics** — Connectivity and network troubleshooting.
-- **IP Information** — IPv4 and IPv6 analysis.
-- **Privacy Tools** — Network privacy checks and configuration information.
-- **Custom UI** — Animated graphite interface with custom controls and navigation.
+### 02. Domain Intelligence
+- Domain information
+- WHOIS lookups
+- DNS record inspection
+- Nameserver information
+- MX record analysis
+- Domain resolution
+- Subdomain investigation
 
-### Interface
+### 03. DNS Diagnostics
+- DNS lookup
+- Reverse DNS
+- DNS propagation checks
+- DNS troubleshooting
+- Record inspection
+- Resolver diagnostics
 
-Designed around a minimalist dark graphite aesthetic with smooth transitions, custom navigation and interactive components.
+### 04. Network Diagnostics
+- Network connectivity checks
+- Ping diagnostics
+- Traceroute
+- TCP connectivity testing
+- Port status inspection
+- Network interface information
+- Routing information
 
-### Built With
+### 05. Reverse Engineering
+- PE file inspection
+- Executable metadata analysis
+- File structure inspection
+- Binary string extraction
+- Import and export inspection
+- File signature identification
+- Basic static analysis utilities
+
+### 06. Hashing & Cryptography
+- MD5 hashing
+- SHA-1
+- SHA-256
+- SHA-384
+- SHA-512
+- File hashing
+- Hash comparison
+- File integrity verification
+
+### 07. File Analysis
+- File metadata inspection
+- File identification
+- Extension inspection
+- Binary information
+- Entropy analysis
+- Hexadecimal inspection
+
+### 08. Privacy & Security
+- Public IP information
+- DNS configuration inspection
+- Network privacy checks
+- Connection information
+- Security configuration diagnostics
+
+### 09. System Information
+- Hardware information
+- Operating system information
+- Network adapter details
+- System diagnostics
+- Environment information
+
+## Interface
+
+The application features a custom graphite interface with:
+
+- Animated navigation
+- Custom window controls
+- Smooth page transitions
+- Interactive components
+- Minimal monochrome styling
+- Organized tool categories
+
+## Technology
 
 - C++
 - C#
+- .NET 8
 - Windows desktop technologies
 
-### Credits
+## Credits
 
 Developed by **1nox**.
 
----
+**1nox to0l — One toolkit. Multiple capabilities.**

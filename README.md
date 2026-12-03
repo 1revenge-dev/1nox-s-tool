@@ -18,6 +18,10 @@ The application itself is lightweight, but requires the .NET 8 Desktop Runtime t
 - Runtime is not bundled
 - Windows 10/11 x64
 
+## Screenshots
+
+![1nox to0l](main.png)
+
 ## Features & Modules
 
 ### 01. IP Intelligence

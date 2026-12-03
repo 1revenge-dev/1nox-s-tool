@@ -119,3 +119,14 @@ The application features a custom graphite interface with:
 Developed by **1nox**.
 
 **1nox to0l — One toolkit. Multiple capabilities.**
+
+
+## Questions, Transparency & Support
+
+Have questions about 1nox to0l, how it was developed, or how certain features work?
+
+Add **1.revenge** on Discord for further explanations, technical questions, or support.
+
+If you have concerns about the application being flagged as malware, feel free to reach out. I'm happy to explain how the software was developed, what it does, and how its components work.
+
+Transparency matters. You're welcome to inspect the source code and ask questions before using the application.

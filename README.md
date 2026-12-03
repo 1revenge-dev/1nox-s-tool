@@ -19,8 +19,9 @@ The application itself is lightweight, but requires the .NET 8 Desktop Runtime t
 - Windows 10/11 x64
 
 
-<img src="./Screenshots/main.png" width="900">
+## Preview
 
+![1nox to0l](1nox-preview.png)
 
 ## Features & Modules
 

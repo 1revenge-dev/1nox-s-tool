@@ -5,6 +5,22 @@
 
 1nox to0l brings together network analysis, reverse engineering utilities, file inspection, cryptographic hashing, IP intelligence and system diagnostics in one desktop application.
 
+
+
+## Distribution & Runtime
+
+**Download size: approximately 145 MB**
+
+1nox to0l is distributed as a self-contained Windows application. The required .NET runtime is bundled with the application, meaning users do not need to separately install the .NET runtime to launch it.
+
+- Self-contained deployment
+- Runtime included
+- No separate .NET installation required
+- Designed for Windows 10/11 x64
+
+The larger package size is due to the bundled runtime and application dependencies.
+
+
 ## Features & Modules
 
 ### 01. IP Intelligence
